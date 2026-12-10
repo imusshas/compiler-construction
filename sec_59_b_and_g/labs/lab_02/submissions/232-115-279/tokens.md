@@ -1,10 +1,12 @@
 Lab 02 token inventory
 
 Student ID: 232-115-279
+
 Section: sec_59_b_and_g
 
 Token sequence for public.c
 
+```text
 int,KEYWORD
 main,IDENTIFIER
 (,DELIMITER
@@ -62,3 +64,4 @@ return,KEYWORD
 ;,DELIMITER
 },DELIMITER
 },DELIMITER
+```
