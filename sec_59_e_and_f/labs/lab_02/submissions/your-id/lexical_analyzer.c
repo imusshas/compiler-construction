@@ -14,6 +14,7 @@ int main(int argc, char **argv) {
         return 2;
     }
     /* TODO: scan, classify and print one lexeme,TOKEN line per token. */
+   
     fclose(input);
     return 0;
 }
